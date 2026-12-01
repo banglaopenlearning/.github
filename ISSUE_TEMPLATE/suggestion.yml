@@ -1,0 +1,10 @@
+name: পরামর্শ দাও / Suggest an idea
+description: নতুন উদাহরণ, অনুশীলনী, অধ্যায় বা বিষয় / A new example, exercise, chapter or subject
+labels: ["পরামর্শ / suggestion"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: তোমার পরামর্শ / Your idea
+    validations:
+      required: true

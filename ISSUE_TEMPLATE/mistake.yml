@@ -1,0 +1,28 @@
+name: ভুল জানাও / Report a mistake
+description: বানান, তথ্য, সূত্র বা কোডের ভুল / A typo, wrong fact, formula or code error
+labels: ["ভুল / mistake"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: কোন পাতায়? / Which page?
+      description: পাতার লিংক বা অধ্যায়ের নাম / Page link or chapter name
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: কী ভুল? / What is wrong?
+      description: যেটা লেখা আছে, আর যেটা হওয়া উচিত / What it says, and what it should say
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: ধরন / Kind
+      options:
+        - বানান বা ভাষা / Spelling or language
+        - তথ্য বা ব্যাখ্যা / Fact or explanation
+        - সূত্র বা গণিত / Formula or maths
+        - কোড / Code
+        - অন্য কিছু / Something else
